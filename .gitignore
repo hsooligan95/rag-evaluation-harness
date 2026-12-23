@@ -7,3 +7,6 @@ evals/results/*.json
 !evals/results/.gitkeep
 !evals/results/latest.json
 .DS_Store
+
+# Graphify knowledge graph output
+graphify-out/
